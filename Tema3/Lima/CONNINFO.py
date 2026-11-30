@@ -1,0 +1,1 @@
+CONNINFO = "host=localhost port=5432 dbname=dbsensores user=iotdblima password=pass"
