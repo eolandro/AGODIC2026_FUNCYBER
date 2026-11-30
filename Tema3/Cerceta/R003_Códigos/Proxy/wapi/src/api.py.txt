@@ -1,0 +1,3 @@
+from bottle import post, request, run
+
+@post('/guardarTemperatura') # or @route('/login', method)
