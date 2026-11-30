@@ -1,0 +1,3 @@
+PS C:\Users\Andre\Documents\SEPTIMO\fundamentos\webapi\wapi> poetry run python src/api.py
+PS C:\Users\Andre\Documents\SEPTIMO\fundamentos\pio\hola> pio run --target=upload
+PS C:\Users\Andre\Documents\SEPTIMO\fundamentos\pio\hola> pio run                                                       

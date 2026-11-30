@@ -1,0 +1,17 @@
+[project]
+name = "wapi"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "andresjesgarcia-alt",email = "andresjesgarcia@gmail.com"}
+]
+requires-python = ">=3.11"
+dependencies = [
+    "bottle (>=0.13.4,<0.14.0)",
+    "waitress (>=3.0.2,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

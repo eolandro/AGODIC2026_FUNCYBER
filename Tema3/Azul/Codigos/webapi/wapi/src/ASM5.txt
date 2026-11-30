@@ -1,0 +1,13 @@
+vold main (){
+	TRISC = 0;
+	PORTC = 1;
+	DELAY (400);
+	WHILE (1){
+		PORTC = PORTC << 1;
+		DELAY (400);
+		IF (PORTC == 128){
+			PORTC = 1;
+			DELAY (400);
+		}
+	}
+}
