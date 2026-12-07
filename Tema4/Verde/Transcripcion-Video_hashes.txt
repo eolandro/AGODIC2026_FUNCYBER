@@ -1,0 +1,302 @@
+Capítulo 1: Introducción
+0:00 Nosotros somos el equipo verde y en este video vamos a ver un poco más o menos de cómo realizar una auditoría de contraseñas usando la herramienta John the Ripper.
+
+0:08 Esta herramienta es una de las más conocidas en el mundo de la ciberseguridad para poder crackear contraseñas. El día de hoy vamos a ver
+
+0:17 el proceso de qué es John the Ripper, el cómo instalarlo en Ubuntu. En este caso vamos a trabajarlo en Ubuntu desde
+
+0:24 WSL en nuestro sistema de Windows, cómo preparar los archivos de contraseñas y cómo lanzar un ataque de diccionario usando la wordlist llamada rockyou.txt.
+
+0:35 Bien, iniciemos. ¿Qué es John the Ripper?
+
+0:37 John the Ripper es una herramienta de código abierto que es muy usada para poder realizar pruebas de fortaleza de contraseñas. Lo que hace es tomar una
+
+0:46 contraseña hasheada, es decir, cifrada o con una función hash que es como encriptación,
+
+0:51 e intentar averiguar cuál es la contraseña original, probando muchísimas combinaciones hasta poder encontrar una que al aplicarle la misma función hash coincida con el hash objetivo.
+
+1:04 Con esto es importante recalcar que existen distintos tipos de ataque: el de fuerza bruta, que prueba todas
+
+1:12 las combinaciones posibles, y el ataque de diccionario, que es el que vamos a hacer el día de hoy en este videotutorial, donde en lugar de probar
+
+1:21 combinaciones al azar, usaremos una lista de contraseñas reales y comunes, filtradas de bases de datos reales que han sido comprometidas
+
+1:29 en el pasado, los cuales son los diccionarios que usaremos. El diccionario que vamos a usar para esta prueba se llama RockYou.
+
+1:39 Sí, el diccionario que usaremos para esta prueba se llama RockYou, pero existen varios diccionarios. En este caso,
+
+Capítulo 2: Búsqueda de diccionarios (rockyou.txt)
+1:45 podríamos buscar wordlist, y por aquí estaría. Podríamos llegar a
+
+1:52 usar este. Nosotros decidimos usar RockYou, ya que es el que encontramos que
+
+1:59 tiene 100 millones de registros, si no mal recuerdo,
+
+2:06 y es el que usaremos el día de hoy. Este
+
+2:14 viene de una filtración real de la empresa RockYou que ocurrió en el año 2009 y contiene más de 14 millones de
+
+2:21 contraseñas reales que la gente usaba en ese entonces. Este es uno de los diccionarios más usados
+
+2:29 en el mundo de la seguridad informática, precisamente porque refleja patrones muy reales de
+
+2:38 cómo las personas crean sus contraseñas.
+
+2:42 Entraremos a la página de RockYou. En este caso podemos descargar el archivo, el archivo comprimido, el archivo TXT
+
+2:50 comprimido. O bien podemos entrar aquí al enlace de GitHub que encontramos una vez que buscamos RockYou
+
+2:59 y nos va a descargar directamente el archivo TXT. En este caso, nosotros lo que queremos, lo que vamos a hacer, ya
+
+3:06 que estaremos trabajando desde la terminal de WSL de Ubuntu,
+
+3:14 vamos a copiar la dirección o enlace de GitHub.
+
+Capítulo 3: Abrir terminal de Ubuntu en WSL
+3:17 Una vez que buscamos nuestro diccionario, vamos a abrir la terminal de Ubuntu.
+
+3:26 Vamos a buscarla, ya que la tenemos instalada.
+
+3:31 Una vez que cargue la terminal, es importante mencionar que debemos de instalar John the Ripper,
+
+3:41 pero el proceso es el mismo, es exactamente el mismo que en una instalación nativa de Ubuntu.
+
+3:50 Bueno, esperamos a que cargue.
+
+3:56 Como podemos ver, ya cargó. Primero vamos a actualizar los paquetes
+
+Capítulo 4: Actualizar paquetes en Ubuntu
+4:04 de instalación de Linux, que se hace con el subcomando sudo apt update.
+
+4:13 update.
+
+4:15 Con este comando vamos a actualizar toda la lista; con esto vamos a instalar las versiones
+
+4:24 que vienen en los repositorios oficiales de Ubuntu.
+
+4:29 Entonces, esto lo que hace es actualizar los paquetes para poder instalar de manera correcta John the Ripper.
+
+4:38 Una vez que esperamos a que se termine de actualizar todos estos paquetes,
+
+Capítulo 5: Instalación de John the Ripper
+4:46 una vez que se actualiza toda la lista de paquetes, usaremos el comando sudo apt install
+
+4:53 john y con esto estaríamos instalando John the Ripper.
+
+5:00 Como ya lo tenía instalado, se ve aquí claramente que dice que John ya está instalado en la última versión.
+
+5:10 Para comprobar realmente qué versión tenemos de John y que realmente se haya instalado, podemos escribir el comando john y
+
+5:18 nos va a mostrar la información desde el nombre del programa y qué versión tenemos hasta las demás opciones.
+
+5:28 Una vez que ya tenemos John the Ripper instalado, debemos descargar nuestro
+
+Capítulo 6: Descarga del diccionario de contraseñas
+5:37 diccionario de contraseñas, lo cual vamos a traer desde el repositorio de GitHub con el siguiente comando, sería con el comando curl...
+
+5:51 rockyou.txt.
+
+5:56 Y vamos a pegar el comando de GitHub que habíamos copiado. Una vez que tenemos este comando,
+
+6:05 lo vamos a ejecutar, le vamos a dar Enter y debemos esperar a que se termine de descargar.
+
+6:10 El archivo pesa cerca de 140 MB aproximadamente y este contiene
+
+6:17 un aproximado de 14 millones de líneas, donde cada una tiene una contraseña distinta. Entonces esperamos a que se descargue.
+
+6:31 Una vez que se descargó el paquete, vamos a comprobar que esté guardado con el siguiente comando, que es ls -lh
+
+6:38 rockyou.txt. Aquí vemos que sí está guardado. ¿Dónde se descargó?
+
+6:45 Bien. Para poder crackear las contraseñas desde nuestro sistema Linux, necesitamos dos archivos, los
+
+Capítulo 7: Archivos requeridos (/etc/passwd y /etc/shadow)
+6:53 cuales tenemos en esta carpeta, que vendrían siendo el archivo passwd y el archivo shadow: el passwd
+
+7:01 contiene la información de los usuarios y el archivo shadow contiene los hashes de las contraseñas por separado.
+
+7:09 Es vital mencionar que por separado ninguno de los dos
+
+7:16 sirve del todo, ya que passwd no tiene los hashes —como vemos al abrirlo
+
+7:23 con el Bloc de notas—. Aquí vamos a ver que solamente tiene la ruta o a qué usuario
+
+7:29 están vinculadas las contraseñas, mientras que shadow no tiene toda la información
+
+7:39 que John necesita para poder desencriptarla, porque como se puede ver solamente tiene el hasheo y lo que
+
+7:46 queremos es que tanto el hasheo como el usuario estén unidos en un solo archivo.
+
+Capítulo 8: Preparación de hashes con unshadow
+7:52 Para esto nos va a servir de mucha ayuda el comando unshadow.
+
+7:58 Usaremos una herramienta llamada unshadow, que viene incluida con John the Ripper y que nos ayuda a combinar ambos archivos en uno solo para que así podamos usarlo.
+
+8:11 En nuestro caso, como acabamos de mostrar, ya tenemos los archivos passwd, shadow0 y shadow1, que vendrían siendo
+
+8:20 los archivos que nos pasaron o que nos
+
+8:28 compartieron para desencriptar. Primero que nada, vamos a acceder a la ruta para ver en dónde estamos. Bien,
+
+8:36 accederemos a la ruta de cd /mnt/
+
+8:43 c/Users/
+
+8:51 y el usuario con el que estaremos trabajando.
+
+8:55 Y es la carpeta donde vamos a tener los
+
+9:03 archivos. Como podemos mostrar con el comando ls, aquí se muestra que tenemos el passwd, el shadow0 y el shadow1.
+
+9:15 Para poder fusionar estos archivos, una vez que ya estamos en la carpeta, vamos a utilizar la herramienta
+
+9:21 unshadow, el passwd con el shadow0,
+
+9:30 al cual le vamos a agregar posteriormente el nombre de
+
+9:38 hashes0.txt, que es donde vamos a probar los hashes. Una vez que
+
+9:46 ya tenemos el comando, le damos Enter y volveremos a repetir el mismo comando, pero ahora para el shadow1 y poder crear el archivo de hashes1.txt.
+
+10:02 Listo. Una vez que creamos estos dos archivos, son los que vamos a
+
+10:08 usar directamente con los archivos .txt. Para que veamos el formato del usuario seguido con el hash
+
+Capítulo 9: Visualización del formato usuario y hash
+10:16 de la contraseña, vamos a utilizar el comando cat con hashes0.txt.
+
+10:30 Bueno, nos equivocamos escribiendo el nombre hashes, y aquí vamos a ver que está toda la contraseña del usuario
+
+10:39 root, todo el hash de la contraseña y esta información de la ruta que va asociada a la contraseña que estaba en nuestro archivo passwd.
+
+10:50 En este caso, el hash empieza por un
+
+10:57 signo de pesos, una y y un signo de pesos ($y$), lo cual nos está indicando que este algoritmo es yescrypt, un
+
+11:04 algoritmo moderno y bastante robusto, el cual se puede usar en distribuciones recientes de Ubuntu o Debian.
+
+11:13 Bien, ahora vamos a pasar a lanzar el ataque de diccionario. Vamos con el comando
+
+Capítulo 10: Ataque de diccionario 1 (hashes0.txt)
+11:22 john, el cual nos ayudará a empezar a recorrer los
+
+11:29 diccionarios uno por uno para poder descubrir o crackear el hash de esta contraseña, que es el objetivo de
+
+11:37 esta práctica. Sería con el comando john --format=crypt --wordlist=
+
+11:44 y la ruta del diccionario.
+
+11:52 Este --format=crypt es para poder ejecutar el comando de manera correcta, ya que como vimos tiene un
+
+12:01 estilo de encriptación diferente al de versiones anteriores.
+
+12:08 Después del --wordlist= vamos a pasar la ruta en la cual está almacenado
+
+12:17 el rockyou.txt, que en este caso
+
+12:23 vamos a acceder y le vamos a pasar
+
+12:29 como parámetro extra el hashes0.txt para que comience a trabajar.
+
+12:37 Es importante poner la ruta completa del diccionario, ya que estoy ejecutando el comando desde una carpeta
+
+12:44 distinta, por lo cual nos generaría error. Si tu diccionario lo llegas a poner en la misma
+
+12:53 carpeta donde se va a correr el comando, con solamente poner rockyou.txt es más que
+
+13:01 suficiente. Una vez que ya tenemos los archivos
+
+13:08 respectivos en cada carpeta, ejecutamos el siguiente comando, el cual nos va a permitir lanzar john
+
+13:17 con el formato crypt, el --wordlist llamando a rockyou.txt,
+
+13:23 aplicando el hash al hashes0.txt y lo ponemos a trabajar.
+
+13:34 Como vemos, ya está empezando a trabajar.
+
+13:37 Esperaremos a que termine de hacer su trabajo. Puede que tarde poquito, puede que tarde mucho.
+
+13:44 Mientras tanto, realizaremos un breve corte para mostrarles cuando se termine de ejecutar todo el
+
+13:53 comando y ver si ya terminó de desencriptar la contraseña.
+
+Capítulo 11: Resultados 1 (--show)
+13:59 Podemos ver aquí que ya se lograron encontrar... aquí se muestra que pasamos de cero contraseñas encontradas a tener una contraseña
+
+14:07 encontrada en este lapso de tiempo. Como se ve, para la primera contraseña tardó 28 minutos.
+
+14:16 El porcentaje indica cuánto del avance lleva cubierto.
+
+14:26 Esto significa cuántas combinaciones por segundo está probando y la palabra final que fue
+
+14:34 esta. Entonces ahora vamos a usar el siguiente comando, que es john
+
+14:41 --show hashes0.txt, con el que le estamos
+
+14:49 indicando que John deberá mostrarnos la información que se encontró en el hash, ya que está crackeada la
+
+14:56 contraseña. Le damos Enter y aquí nos damos cuenta de que la contraseña ya está crackeada, que la contraseña es
+
+15:03 Anita lava la tina para la ruta de este usuario.
+
+15:08 Y aquí dice que una contraseña con hash ha sido crackeada.
+
+Capítulo 12: Ataque de diccionario 2 (hashes1.txt)
+15:13 Bien, una vez que ya tenemos la primera, usaremos otra vez el mismo comando para comenzar a crackear la segunda, que
+
+15:21 es --format=crypt
+
+15:32 --wordlist=. Y aquí vamos a poner la ruta donde se encuentra el
+
+15:39 archivo de rockyou.txt.
+
+15:45 Y ahora vamos a probarlo en el hashes1.txt.
+
+15:50 Le damos Enter y vemos cómo empieza a ejecutarse; le daremos tiempo para que se termine
+
+15:58 de ejecutar, ya que como pasó en el caso anterior, puede que llegue a tardar bastante tiempo. Entonces le daremos
+
+16:07 tiempo y realizaremos un corte en lo que se termina de ejecutar el hash de esta contraseña.
+
+Capítulo 13: Pausar y reanudar sesión (--restore)
+16:16 Por ejemplo, si necesitamos cerrar la sesión porque está tardando mucho y luego volver a mostrar dónde se quedó, podemos salirnos de la sesión
+
+16:25 con un Ctrl + C y posteriormente podemos usar un john --restore.
+
+16:33 Y lo que va a hacer es volver a retomar la sesión desde donde nos quedamos. Como se muestra, empieza desde el minuto 3 hasta donde vamos a continuar.
+
+16:45 Ya se terminó de procesar el hash de la contraseña. Como podemos observar, en este caso de la segunda contraseña se
+
+Capítulo 14: Resultados 2 (--show)
+16:53 tardó aproximadamente 7 horas, un poquito más, 7 horas y media como se puede mostrar, pero ya está crackeada la contraseña.
+
+17:03 Entonces, como anteriormente lo mostramos para poder ver la contraseña, usamos el comando john --
+
+17:12 show y el nombre del archivo, que es hashes1.txt.
+
+17:18 Entonces aquí lo mostramos y dice que esta es la contraseña que se encontró para el hash...
+
+17:28 Aquí podemos ver la contraseña...
+
+17:36 que una contraseña con hash ha sido crackeada y que no resta ninguna. E igual volvemos a mostrar que ya tenemos el
+
+17:44 hash de las dos contraseñas en hashes0.txt y aquí se muestra que ya tenemos el hash
+
+17:52 tanto de la contraseña que está en inglés como de la contraseña que está en español.
+
+Capítulo 15: Conclusión y uso ético
+18:03 Y pues bueno, nada más para concluir, así es como se realiza una auditoría básica de
+
+18:10 contraseñas utilizando John the Ripper con un ataque de diccionario. Esta herramienta ha sido ampliamente
+
+18:17 utilizada por varios profesionales de ciberseguridad para evaluar qué tan robustas son las contraseñas de
+
+18:26 un sistema, o qué tan seguras son, y detectar cuáles contraseñas que se están usando dentro del sistema son débiles o
+
+18:33 muy comunes, ya que realmente podrían representar un riesgo de seguridad para el sistema.
+
+18:40 Recordemos que esta herramienta debemos usarla de manera ética y responsable,
+
+18:47 únicamente en sistemas propios y con autorización.
+
+18:52 Y pues bueno, sería todo. Muchas gracias.

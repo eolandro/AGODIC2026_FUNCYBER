@@ -1,0 +1,229 @@
+0:00 Este, hola, yo soy Jorge Medina Hernández, yo soy Valente López Damián, yo soy Ángel Alexis Hernández Martínez.
+0:08 Este, bueno, ahorita en este caso, en este podcast vamos a hablar un poco de lo que sería este herramientas de hacking ético. Bueno, antes de hablar de
+0:17 las herramientas del hacking ético, este, pues yo, bueno, ¿ustedes qué entienden por hacking ético?
+0:25 Ético. Bueno, para mí así ahora sí que me suena como tal ahora sí que hacer, ¿cómo decirlo? Explorar en
+0:33 dispositivos de otras personas, pero de una forma ética y legal así que respalda sus archivos, no vulnerarlos o bueno, vulnerarlos, pero como decir, "No, pues
+0:42 encontramos esta vulnerabilidad para que lo cheques." Algo así me suena de momento.
+0:46 Sí, sí, a fines pues no, no maliciosos, o sea, así acceder a su información, digamos eh personal o a
+0:55 información sensible, pero sin fines este sí maliciosos.
+1:01 Aparte es importante mencionar que normalmente para aprender este tipo de cosas como el hacking ético se hacen mediante ambientes controlados en
+1:09 algunas ocasiones mediante máquinas virtuales, cosas así para evitar corromper o vulnerar datos sensibles de
+1:17 otras personas. Eso es mediante la manera en la que se aprende eh de herramientas hay software también
+1:26 especializado, bueno, no tan especializados, sino que software que son ahora sí que, ¿cómo decirlo? Este, se desempeñan mejor en ese ámbito,
+1:34 ¿no? Por ejemplo, podemos hablar de Kali Linux, no sé.
+1:39 Sí, pero Ajá. Dale, dale. Hay que hay que especificar bien, bueno, hay que darnos cuenta de que pues
+1:48 este hasta para las herramientas de hacking ético se dividen en algunas categorías como puede ser eh categorías para escanear
+1:56 vulnerabilidades o ya que cheque de redes de más en los puertos, cosas así. Sí, hasta
+2:06 para esto hay subcategorías como en todo.
+2:10 Bueno, alguna, por ejemplo, bueno, este eh herramienta que ustedes ubiquen de este tipo. Por ejemplo, yo en mi caso,
+2:18 no sé, este la que más me viene a la mente en este caso sería Nmap. No sé, bueno, si ustedes la han escuchado.
+2:26 Este, más o menos para qué sirva Nmap.
+2:29 Eh, bueno, en este caso sirve para uno checar puertos que están abiertos, este, hosts que están activos y versiones
+2:38 en general de software, justamente pues para ver en bueno, por lo que entiendo, para ver en dónde los atacantes pueden, digamos que entrar.
+2:47 Okay.
+2:49 A mí ahora que recuerdo, bueno, sí, dime.
+2:54 No, una que hace no mucho empecé a escuchar. Bueno, son dos. Este, una de ellas es este John the Reaper, que este
+3:02 pues es un software especializado en recuperación o de contraseñas para descifrarlas en base a diccionarios.
+3:11 O sea, o sea, tal cual si yo pongo una contraseña con ese software, ¿me lo puedes vulnerar por así obtenerla?
+3:17 Sí, no, depende. O sea, sí, sí se puede, no es cosa del otro mundo, pero realmente tiene su grado de
+3:26 complejidad, ya que John the Reaper no es como que le metas la contraseña hasheada, o sea, encriptada y ya te la averigüe así, así como así. La cuestión
+3:35 con John the Reaper es que debes de buscar ciertos diccionarios de contraseñas que hay ciertos diccionarios en la web que
+3:42 son contraseñas que son como las más comunes, las que son más fáciles de averiguar y en base a estos diccionarios
+3:50 es como trabaja John the Reaper. Usa estos diccionarios para explorarlos todos.
+3:55 ¿Coincidencias, no? Sí. Explorarlos e ir sacando coincidencias y en base a eso averiguar la contraseña.
+4:01 Sí, sí. Dudo mucho que por ejemplo que con John the Reaper directamente ya nada más metas digamos que tu clave privada de RFC y ya la desencripten.
+4:11 Ojalá porque yo perdí la mía contraseña. Hay que guardarlas más en papelito.
+4:19 Está está bien guardada que no la encuentro.
+4:23 No, yo la recuperé por mis incapacidades. Me di cuenta por un error del sistema del mismo de ¿cómo se llama?
+4:30 de del escritorio virtual del IMSS, pero este alguna Bueno, okay. Reaper.
+4:40 Ajá. Este, yo que sé de una de que se enfoca más que nada en redes que se llama Wireshark,
+4:47 que creo que ahora sí que permite capturar y analizar el tráfico en la red y pues más que nada nos permite ver cómo se comunican todos los dispositivos
+4:55 entre sí, así como detectar ciertos comportamientos sospechosos, ¿no? Como ver qué dispositivo está conectado a otro y viceversa.
+5:06 Parte del funcionamiento de, bueno, por lo que tengo entendido, parte del funcionamiento de Wireshark es este explorar, por ejemplo, si estás
+5:13 conectado a una red pública, explorar qué qué usuarios están como conectados, por así decirlo, y ver parte de la
+5:21 información que están mandando por el tráfico de la red, por ejemplo, una búsqueda, una petición HTTP o cosas así.
+5:30 De hecho, creo, a ver, no sé, digo esto sí no sé, no no recuerdo muy bien. De hecho, creo que hasta inclusive, bueno, una vez llegué a ver que creo que
+5:36 igual se podían obtener el DNS este de la de la red, este, digamos, o sea, está
+5:43 el dispositivo, se está utilizando este Wireshark y les aparecía tal cual directamente el DNS a la de la página a
+5:51 la que estaban accediendo o ese tipo de cosas.
+5:55 Sí, ese sí para que veas no sabía que podía llegar a tales a tal punto. O sea, o sea, te digo, eso es lo que, o
+6:03 sea, vagamente recuerdo haber visto en algún en algún foro, ¿no? Tanto, no tengo muy este fresco el dato, o sea, no
+6:11 sé si o sea si realmente sí era eso o a lo mejor me habré confundido, pero o sea, recuerdo vagamente que creo que había cierta forma de que te
+6:19 apareciera tal cual el DNS del tráfico de la red, en este caso de los diversos dispositivos.
+6:26 Bueno, pero para verlo en un foro también hay que tomarlo como Sí, sí, o sea, no es como que
+6:34 sí, justo ahí cualquier persona puede entrar y comentar cualquier cosa y no así que no no hay forma de verificarlo, a menos que pues obviamente sí te alguna
+6:43 fuente ya confiable, ¿no? Pero pues sí es diferente.
+6:48 Exactamente. Bueno, también por ejemplo otra que yo llegué a ver si creo que si no mal recuerdo se llamaba Metasploit,
+6:55 Metasploit, no, Metasploit, perdón, Metasploit. Este era el este tal cual ejecutaba exploits en software para ver
+7:03 vulnerabilidades, obviamente igual con como lo que hemos estado comentando con permisos, digámoslo de esa forma, estarse metiendo pues este sí, o sea, de
+7:12 forma autorizada, o sea, no nada más este metiéndose porque sí. Okay.
+7:19 Hm. También bueno. Ah, no sé si cuenta como herramienta, pero si es como un método de hacking ético
+7:28 para por llamarlo así es este, no estoy muy seguro, pero es el se llama creo SQLmap
+7:35 y es para probar cierto código de inyección de SQL en algunas páginas para ver si desde su parte del SQL es segura o se puede vulnerar de manera fácil.
+7:47 Ah, sí, me suena. Eso principalmente, como dijiste, para base de datos, ¿no? Ajá.
+7:52 Así que validar entradas, usuarios y todo eso. Justo, justo.
+7:57 Intenta hacer un ataque de acceso de fuerza bruta, por ejemplo, en un inicio de sesión, acceso de fuerza bruta, pero
+8:04 inyectando SQL directamente en el en el frontend, en la parte del inicio, ¿no?
+8:11 Desde el backend.
+8:14 Okay, creo que recuerdo este ya hace un momento estuve investigando así, ahora sí que me metí a medio investigar poquito el tema, encontré una
+8:22 herramienta que se llama Sherlock, tal cual y pues permite comprobar si el nombre de usuario aparece en distintas plataformas públicas
+8:30 y pues por ende este da pie a hablar como ahora sí que tus datos no son del todo privados, ¿no? Sino que queda una huella que está registrada permanentemente.
+8:40 Es un dato curioso, la verdad. Eh, la verdad no lo conocía.
+8:47 Este, dale dale, no, dale dale dale.
+8:51 Igual había una página, no recuerdo la verdad el nombre, no sé si alguno de lo recuerda, que era para verificar tus contraseñas. Justamente eso lo vimos
+8:58 en clases de Fundamentos de Ciberseguridad.
+9:01 Sí, sí recuerdo la página, pero la verdad no recuerdo el nombre.
+9:05 Este, sí, ahora sí que tal cual metías una contraseña, no sé, vieja, así querías comprobar si era del todo segura o si ya la han estado buscando, por así decirlo.
+9:15 Sí, el mismo software se encargaba de verificar cuántas posibles contraseñas se han usado con la misma.
+9:26 Sí, algo así.
+9:29 Ah, sí, sí, algo así. Te aparecía tal cual tu igual si te parecía una así era una que muy usada era como para replantearse, ¿no? De si seguir usando
+9:37 esa contraseña o no ya que era muy pública.
+9:42 Eso sí igual, o sea, bueno, digo, iba a decir curioso, pero realmente no es curioso si te lo pones a pensar, ¿no? Pero, o sea,
+9:50 es gracioso, cagado, entre comillas, muchas comillas que pues siempre se utilizan ese tipo de herramientas como mencionan Nmap,
+9:59 este Reaper, este Wireshark, justamente pues en el sistema operativo
+10:06 este bueno, en diferentes distros de Linux, específicamente en Kali Linux.
+10:12 Bueno, pues es que también hay que saber que Linux te da bastantes libertades, nada como Windows que te pide permisos para te pide permisos permisos.
+10:21 Y bueno, y tomando en cuenta también que pues Linux es de código abierto.
+10:25 Sí, ahí es cualquiera puede aportar al código e implementar mejoras, digo, no es como Windows que te pide permisos
+10:32 hasta en los permisos, eso sí.
+10:38 Bueno, ahorita, ahorita algo de mencionando la red, recuerdo una que se, si no mal recuerdo, se llama Ettercap, era una
+10:47 está enfocada más que nada al rastreo y por lo que tengo entendido era una herramienta de código abierto. Tampoco recuerdo muy bien.
+10:57 Eso sí, la verdad no no era lo que sí era rastrear datos protegidos
+11:04 en la web. Es más que nada para la parte de las vulnerabilidades en la web.
+11:12 Okay.
+11:14 No, pero sí te da un poquito a pensar, ¿no?, de que ahora sí que, bueno, uno como usuario a lo mejor sin saber nada de eso tiene experiencia de que no, pues
+11:22 soy privado, ¿no? Obviamente mis datos no están recopilados, los borro y ya está, pero pues no dejan una huella ahí importante.
+11:31 Pues sí, pues hay que saber que a pesar de que se mencione mucho el código de ética, hay muchas personas que
+11:38 todo lo que aprenden lo hacen para fines maliciosos, entonces al final del día no sirve de nada intentar implementar todo ese código de
+11:47 ética. Ahí bueno, de forma oportuna también, ¿no? O sea, de que, por ejemplo, en este caso de que pues como ya lo habías mencionado, pues al final
+11:54 estas herramientas no es como que nada más le presiones un botón y ya te eh digamos que todos los datos, ¿no?
+12:01 Tiene su grado de complejidad a nivel de ya sea de utilización, configuración, este, justamente pues también no para
+12:09 que no para cualquier persona este vaya y de repente ya te quiera vulnerar o quiera vulnerar este cierta este
+12:17 plataforma, lugar y demás y pues ahí entra el hacking ético, ¿no? Ahora sí que se usa más que nada para proteger los
+12:25 datos, no perjudicarlos. Ahora sí que saber un poquito de eso te ayuda demasiado.
+12:31 Bueno, al final del día todo recae en el cómo sean las personas, porque puede que intentes aprender el hacking
+12:37 ético, pero si tú como persona no tienes tu código de ética bien establecido, pues al final del día no va a servir de nada, ¿no?
+12:45 Bueno, sí, sí, sí. Igual pues como bueno también entra, digo, no contradictorio, pero sí muy cierto que por ejemplo en este
+12:52 caso no sea ya lo comentaba el profe Ganí en base de datos, bueno, en taller de base de datos de que no en
+13:00 administración, perdón, de que nos comentaba que pues al final si queremos proteger los datos en contexto de ciberseguridad, pues tenemos que saber
+13:08 nosotros cómo nos van o cómo nos quieren atacar, o sea, tener al final del día ese, digamos que esa malicia entre comillas. Ajá. Esa malicia en
+13:17 nosotros de pues para nosotros saber por dónde nos van a atacar y pues tener bases de cómo protegernos de eso, pensar como el atacante.
+13:28 Mm. Yo sí, por eso digo, o sea, tener en este caso a lo mejor un poco de malicia de este tipo de situaciones de
+13:37 hackeo y demás, este, para saber cómo poder nosotros protegernos o proteger en este en este caso a lo mejor, no sé, las empresas en las que trabajemos o qué sé
+13:46 yo, y pues no haya, digamos que esos percances.
+13:52 Y claramente, como una vez nos mencionó el profesor Leo, que a pesar de que sepamos hacer las cosas y por
+14:00 ejemplo vienen a pedirnos cualquier Facebook, nosotros deberíamos de negarnos porque al final del día nos podemos meter en un problemón si se enteran por que fuimos nosotros, ¿no?
+14:10 Son datos personales que en fin de cuentas justo de que si lo vamos a aprender,
+14:18 debemos de aprenderlo a usarlo con responsabilidad.
+14:24 Sí, está bueno decir que justamente pues está la línea delgada, ¿no? Pues de pues lo sabes hacer pero no lo hagas.
+14:33 Lo sabes hacer, pero la verdadera pregunta es, ¿lo vas a hacer o lo vas a utilizar de forma correcta?
+14:41 Exacto.
+14:42 Eso ya depende de la persona. Ya se aparte ahora sí que el deber ser debería ser que
+14:50 no va, pues, pero no todas las personas piensan igual. Exacto.
+14:58 Igual, o sea, es que regresamos igual al mismo punto, o sea, al final del día, o sea, para poder, digamos que, o sea,
+15:05 curiosamente para poder proteger este tipo de detalles, digamos que sensibles, datos sensibles y demás, eh
+15:14 sí o sí debemos de tener más conocimiento, digamos, o sea, se necesitan personas, digamos que éticas, parecen en este entorno, personas éticas
+15:23 con más conocimiento en tecnología. No sé si me doy a entender, o sea,
+15:30 o sea, es ampliar ampliar el conocimiento de cierta manera malicioso, como es lo de eh conocer qué vulnerabilidades puede
+15:39 haber y de cierta manera explotarlas para poder proteger las cosas.
+15:44 Ajá. Exacto. Hablando de vulnerabilidades, ahora sí que lo que vimos en la materia del profe Leo, ¿no?
+15:49 La Fundamentos de Ciberseguridad como está la del WannaCry, la de Stuxnet y todo eso, ya afectaron demasiado.
+16:01 La verdad ese tema me pareció a mí muy interesante porque pues eso, ¿no?
+16:04 Ahí conocimos los límites de donde pudo llegar ahora sí que unas ciertas personas que no tienen ese conocimiento,
+16:11 por así decirlo, ¿eh? Qué nada, ¿eh? Ajá. Continúa.
+16:19 Este todo, dice. [risas] Esto se bugueó.
+16:28 El sueño ya te está pegando ya. Ya. Poquito, poquito.
+16:33 Y esta parte, esta parte la cortamos y se puede jugar.
+16:39 No creo, carnal. [risas] Bueno, va. Entonces, bueno, ya que hablamos un poco de las herramientas que
+16:47 al menos que investigamos hasta ahora, digamos, de hacking ético, pues hay que pasar a hablar ahora como entre
+16:54 comillas, digamos, cierre de cómo nos pareció la materia, este, cómo nos sentimos con la materia. Digo yo, pues yo en este caso, a pesar de que
+17:03 obviamente pues no pude asistir de forma presencial debido pues a mi fractura, este, hace que no quisiste asistir. Ojalá
+17:11 hubiera sido así. Mi médico, mi médico tiene otros datos, fíjate. Ah, yo te vi y pido otro en cierto.
+17:18 [risas]
+17:19 Yo corro cada rato, ¿eh? Ah, sí va. En silla de ruedas nada más.
+17:24 O sea, en silla de ruedas, yo creo, porque este [grito ahogado] no pues, o sea, o sea, obviamente pues ustedes me me daban
+17:31 esta información. Por ejemplo, recuerdo la actividad que hicimos este con lo de los routers, por ejemplo, a mí me pareció muy entretenido justamente pues
+17:39 hacer esos dominios al final del día porque bueno, como somos eh digamos este alumnos que aún no viven ese apartado
+17:47 pues real, pues se me hace muy interesante, entretenido justamente hacer ese tipo de configuraciones como este creación de dominios para que
+17:55 justamente eh ciertos equipos de cómputo que solamente existen, digamos que en ese dominio, se puedan comunicar o
+18:01 compartir archivos entre sí. Este, al igual que pues, por ejemplo, detalles que me comentan de ciberseguridad que les han contado pues el profe Leo, ¿no?
+18:10 Este, en general, por ejemplo, me llamó bastante la atención el hecho de que apenas justamente creo que apenas empezaron a ver lo de cómputo forense,
+18:19 ¿no? Que pues es justamente análisis forense, no es lo mismo.
+18:23 Ah, análisis, ¿qué es? Una imagen forense, cómputo forense y imagen forense.
+18:28 Bueno, bueno, pero va algo bueno, pero va para allá, ¿no? Al final del día.
+18:32 Borrado, borrado de archivos y recuperación.
+18:36 Eso compré compañero. Este no ha asistido a muchas clases. Es que no me explican bien va esta gente. ¿Qué textos?
+18:44 El punto es de que pues me llama la atención. Se ha aprendido, padre santo.
+18:53 Él está hablando demasiado. Ah, no te pongas celoso. Ya después tu cara.
+19:00 Retomando el punto de Jorge de que la de los dominios estuvo buena, no lo niego, estuvo interesante, pero la verdad, la verdad, la verdad estuvo horrible
+19:08 también. [risas] Pero, ¿por qué?
+19:14 Porque eso sí se batalló haciendo eso.
+19:17 Deja de eso. Imagínate nosotros regresando del hackatón. Sí, sí.
+19:21 Del bendito concurso y sin saber qué onda.
+19:26 O sea, bueno, así estuvo interesante, pero bueno, bueno, yo le sentí muy interesante, pero ya cuando ustedes justamente, o sea, ya este digamos que llegaron para con sus computadoras
+19:34 buenas, porque pues ya ves que yo pues andaba checando cómo tratar de hacerlo, pero con una computadora, con una cosa con mi computadora pues normal que
+19:43 utilizo pues para la escuela y con una tostadora que apenas jala la calculadora
+19:51 este y más pues por el Windows que trae no más estás hablando, Eh, no, mínimo la tuya trae Windows 11. Esta traía Windows 7, creo.
+20:03 Se supone que el siete era el chido, ¿no?
+20:06 Era, pues era, te recuerdo que creo que justamente Ah, no, olvídalo. No, no se cancela. Te voy a decir que justamente pasó con Windows 7 lo de WannaCry, pero no fue el XP, ¿no?
+20:17 El XP, sí, si no mal recuerdo, fue el XP.
+20:22 Sí, sí, sí. Bueno, es también eso. Eso era bastante interesante el aprender más sobre ataques cibernéticos y aprender a
+20:30 diferenciar de que no todo malware significa que sea un virus.
+20:35 Sí, también pues yo también me acuerdo cuando íbamos todavía segundo semestre que andábamos este ahí [resoplido] castrando de ojalá y nos toque ciberseguridad nada más donde la renueven a tal a tal, ¿cómo se llama?
+20:47 Este, especialidad y todo ese rollo y ve al final sí nos tocó ciberseguridad.
+20:53 Tuvimos la suerte porque al parecer ya la cambiaron. Renovar.
+20:59 No sé si ya la han cambiado, pero tengo entendido que ahora sí ya andaban más en pláticas de renovarlo. Sí.
+21:06 Bueno, pero afortunadamente pues nos tocó este la especialidad, te digo. O sea, a mí la neta la neta me encantó lo de
+21:14 las contraseñas. John the Reaper se tardó un buen, no lo niego, pero me encantó. Sí, que está interesante demasiado.
+21:22 Ahora sí que buscar desencriptar contraseña así como el puro hash, el hasheo es eliminar el hasheo en base a diccionarios.
+21:31 Bueno, eliminar el hash en base a diccionarios es, de hecho, no yo no sabía que se podía hacer, para mí era como ya está encriptada, ya no se puede obtener.
+21:39 Exacto. O sea, es muy llamativo justamente ese hecho de que pues, o sea, nosotros a lo mejor hace unos semestres este digamos estábamos en la carrera
+21:47 y decíamos, "No, pues es que qué más se puede hacer, no sea siempre dicen que sistemas, hackeo, este contraseñas,
+21:53 descifrarlas y etcétera y y justamente apenas con todo era, para mí el concepto de hacker era una persona en su sala
+22:01 todo de negro con sus luces RGB y todo ahí con su computadora al 100 con miles de códigos." No, nada que ver.
+22:09 De color verdes, verdes, verdes. Exacto.
+22:12 De verdes y la si no es luces RGB no se puede porque no hay tanta no hay tanto FPS en su máquina.
+22:20 No, fuera de eso. Yo las contraseñas pensé que la encriptación se eliminaba de manera diferente, ¿no? En base a diccionarios.
+22:29 Sí, justo era como ahorita que nos ajamos, bueno, yo en mi caso, en el caso particular, yo me imaginaba que para hacer todo eso era un proceso demasiado
+22:38 complejo y sí es complejo en sí, pero es un poco más sencillo de lo que me imaginé, la verdad.
+22:44 Al final del día viene siendo más un poco más que complejo, viene siendo muy tardado.
+22:50 Eso sí que tu equipo al menos, por lo menos al menos a mí en una pues
+22:58 se tardó 9 horas recorriendo un diccionario de que puede llegar a tener hasta 100 millones
+23:05 de registros. Entonces, sal. [risas] Sí, sí, está pesadito eso.
+23:12 Seguro es que justamente, o sea, que digo curiosamente también, o sea, es que realmente no es que en este tipo de ámbitos sea difícil hacerlo, sino está
+23:20 en el desconocimiento de saber que se puede hacer.
+23:27 Es que bueno, es que definitivamente sí, sí, justo es que definitivamente pues hoy ya se encuentra toda la información en internet. Obviamente no te va a
+23:35 salir, por ejemplo, si quieres este, no sé, justamente desencriptar contraseñas, no te va a salir tan fácil y vas a tener que buscar un poco más, ¿no? Pero, o
+23:43 sea, lo que voy es de que curiosamente todo esto pues no es difícil hacerlo, simplemente se encuentra en el desconocimiento que realmente se puede hacer y después investigar cómo hacerlo.
+23:54 Sí. Bueno, también a esto también ya aporta entra un poco lo del apoyo de la IA que a pesar de que sigue habiendo como
+24:01 cierta cuidado por parte de hay mucha
+24:08 intenta utilizar responsablemente, que si bien tengo entendido que no hay ninguna que te dé tal cual lo
+24:15 necesario para Sí. Para hacer cosas maliciosas. Ajá.
+24:20 Al final del día sigue siendo el apoyo porque te puede dar indicios de qué puedes buscar, puede instruir, ¿no?
+24:30 Bueno, no sé cómo lo voy a borrar, eh, pero el hash no, o sea, no está mala
+24:38 la práctica, está interesante, pero cómo la sufrí.
+24:42 [risas]
+24:44 Le espera la temperatura, ¿no?
+24:47 Sí. No, imagínate llevar 8 horas de registros y que de la nada se vaya la luz. ¿Qué te puedo decir? La falla.
+24:56 A mí la verdad la materia se me hizo demasiado interesante, más que nada por ahora sí que el hecho de que a decir verdad cuando tocó ciberseguridad yo mismo me
+25:05 imaginaba que iba a ser bueno la verdad no me lo imaginaba que me iba a gustar tanto como me terminó gustando, ya que no sé yo ahora sí que a par del
+25:13 conocimiento eso dije no pues va a ser va a ser pesada va a ser esto y todo, no me va a gustar, no sé por qué, la verdad no tengo el contexto así de
+25:21 decirlo no me a gustar por esto, pero al final sí me terminó llamando la atención demasiado. En especial esto de la imagen forense de que recuperar
+25:30 archivos de una memoria que ha sido formateada está demasiado interesante la verdad.
+25:38 Decir que tú crees que ya se formatea y ya se eliminaron para siempre, pero no, aún siguen ahí. O el hecho de
+25:46 tan solo eso del hasheo de contraseñas está también demasiado, bueno, me llamó demasiada la atención.
+25:54 Sí, sí, sí. Yo pienso que la materia es muy muy interesante y sinceramente siento que falta mucho tiempo para poder abarcar más cosas que podrían abarcar.
+26:04 Sí, sí. De hecho, es lo que iba a comentar, o sea, digo, o sea, también en contexto de expectativas a futuro, igual las tengo relativamente altas por lo
+26:11 mismo de que como tú comentas, o sea, todavía falta, o sea, esta fue la primera, o sea, tal cual se llama Fundamentos.
+26:18 Entonces este yo sí tengo expectativas altas, o sea, no está en las nubes de decir, "Ah, es que me voy a aprender a hackear una empresa, no, obviamente no,
+26:26 pero pues sí, definitivamente muchos conceptos que hace unos semestres para mí se me hacían pues muy digamos que
+26:33 complejos o imposibles de aprender, digámoslo, entre comillas, algo que no te imaginas aprender." Ajá. Eso es que a pesar de que
+26:41 como lo ves en películas y dices, "No, no voy a poder hacer eso.
+26:45 Eso no es posible, ¿no?" Y ya llegas aquí es como que realmente sí se podía. Exacto. Así mismo.
+26:55 Pues siento que yo de mi parte sería todo muy interesante la materia. Ojalá, ojalá haya segunda parte, segunda, tercera y cuarta.
+27:03 [risas]
+27:04 No, igual pero pero no de recursada sino a continuación la materia de ciberseguridad regresará en dos
+27:12 [risas]
+27:15 pero que no solo regrese ahí que regrese todavía los otros semestres pero no como recursada hasta esto yo creo bueno creo que hasta aquí ya llegaría el podcast este ya creo
+27:24 que ya es todo de nuestra parte sí ya ya sería todo.
+27:28 Sí, ya sería todo. Y muchas gracias, gracias por escucharnos.
