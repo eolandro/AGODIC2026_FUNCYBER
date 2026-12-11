@@ -94,3 +94,13 @@ Reactivo: Video Tutorial.
 Restricciones: 
 = La duracion del video tutorial no debe superar 5 minutos.
 """
+
+interface range f0/23 - 24
+shutdown
+channel-group 3 mode active
+no shutdown
+exit
+interface port-channel 3
+switchport mode trunk
+switchport nonegotiate
+exit
